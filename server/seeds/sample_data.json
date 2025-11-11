@@ -1,0 +1,34 @@
+{
+  "listings": [
+    {
+      "id": "EU-JAM-001",
+      "title": "Berlin Monthly Jam",
+      "type": "jam",
+      "city": "Berlin",
+      "country": "Germany",
+      "venue": "Kulturfabrik",
+      "lat": 52.52,
+      "lon": 13.405,
+      "datetime": "2025-11-29T20:00:00Z",
+      "crew": "Berlin B-Boys",
+      "contact": "@berlinbboys",
+      "tags": "jam,monthly,all-levels",
+      "photos": "[]"
+    },
+    {
+      "id": "EU-TR-001",
+      "title": "Lodz Open Session",
+      "type": "training",
+      "city": "\u0141\u00f3d\u017a",
+      "country": "Poland",
+      "venue": "Studio 13",
+      "lat": 51.7592,
+      "lon": 19.455,
+      "datetime": null,
+      "crew": "\u0141\u00f3d\u017a Crew",
+      "contact": "lodzcrew@example.com",
+      "tags": "training,weekday,beginner-friendly",
+      "photos": "[]"
+    }
+  ]
+}
